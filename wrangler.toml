@@ -1,24 +1,24 @@
-姓名 = "无服务器-qrcode-hub"
-主要的 = "index.js"
-兼容性_日期 = "2025-03-10"
+name = "无服务器-qrcode-hub"
+main = "index.js"
+compatibility_date = "2025-03-10"
 
 [[d1_databases]]
-绑定 = "DB"
-数据库名称(_N) = "qrcode_hub"
+binding = "DB"
+database_name = "qrcode_hub"
 # 注意：将下面的 id 替换为你自己拷贝的 D1 存储的 id 才能正常使用！
 database_id = "af7942b1-c997-4c48-ba3a-b3f7c16db1ba"
 
-[触发器]
-克朗斯 = ["0 2 */1 * *"]
+[triggers]
+crons = ["0 2 * * * *"]
 
 [[env.dev.d1_databases]]
-绑定 = "DB"
-数据库名称(_N) = "qrcode_hub_dev"
+binding = "DB"
+database_name = "qrcode_hub_dev"
 database_id = "1cfa1ef6-a076-410b-aa19-50f63411313c"
 
-[环境设备触发器]
-克朗斯 = ["*/10 * * * * *"]
+[env.dev.triggers]
+crons = ["*/10 * * * * *"]
 
-[资产]
-目录 = "./dist"
-绑定 = "资产"
+[assets]
+directory = "./dist"
+binding = "ASSETS"
