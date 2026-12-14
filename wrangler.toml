@@ -1,4 +1,4 @@
-name = "无服务器-qrcode-hub"
+name = "my-qrcode-hub"
 main = "index.js"
 compatibility_date = "2025-03-10"
 
