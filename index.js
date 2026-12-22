@@ -16,7 +16,7 @@ const RESERVED_PATHS = new Set([
 ]);
 
 const SESSION_COOKIE = 'token';
-const SESSION_MAX_AGE = 60 * 60 * 24;
+const SESSION_MAX_AGE = 60 * 60 * 24 * 7;
 const EXPIRING_DAYS = 3;
 const EXPIRED_RETENTION_DAYS = 30;
 const DEFAULT_PAGE_SIZE = 10;
